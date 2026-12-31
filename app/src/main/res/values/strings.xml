@@ -1,7 +1,11 @@
 <resources>
     <string name="app_name">کورد کار</string>
+    <string name="subtitle_car">داشبۆردی پەیوەندیی شاشە</string>
     <string name="status_ready">ئامادەیە بۆ پەیوەندی</string>
     <string name="connect_usb">پەیوەندی USB</string>
     <string name="connect_wifi">پەیوەندی Wi-Fi</string>
     <string name="settings_title">ڕێکخستنەکانی شاشە</string>
+    <string name="ip_label">ناونیشانی IP:</string>
+    <string name="open_wifi_settings">کردنەوەی ڕێکخستنی Wi-Fi</string>
+    <string name="open_cast_settings">ڕێکخستنی شاشە / Cast</string>
 </resources>
