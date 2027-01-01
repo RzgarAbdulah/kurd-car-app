@@ -2,7 +2,6 @@ package com.rzgar.kurdcar
 
 import android.media.MediaCodec
 import android.media.MediaCodecInfo
-import android.media.MediaCodecInfo.COLOR_FormatSurface
 import android.media.MediaFormat
 import android.view.Surface
 import java.io.OutputStream
@@ -24,7 +23,7 @@ class H264ProjectionEncoder(
             width,
             height
         ).apply {
-            setInteger(MediaFormat.KEY_COLOR_FORMAT, COLOR_FormatSurface)
+            setInteger(MediaFormat.KEY_COLOR_FORMAT, MediaCodecInfo.COLOR_FormatSurface)
             setInteger(MediaFormat.KEY_BIT_RATE, bitrate)
             setInteger(MediaFormat.KEY_FRAME_RATE, fps)
             setInteger(MediaFormat.KEY_I_FRAME_INTERVAL, 1)
