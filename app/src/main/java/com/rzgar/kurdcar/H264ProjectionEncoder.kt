@@ -1,7 +1,6 @@
 package com.rzgar.kurdcar
 
 import android.media.MediaCodec
-import android.media.MediaCodecInfo
 import android.media.MediaFormat
 import android.view.Surface
 import java.io.OutputStream
@@ -18,12 +17,13 @@ class H264ProjectionEncoder(
     private var running = false
 
     fun start(): Surface {
+        val colorFormatSurface = 0x7F000789 // MediaCodecInfo.COLOR_FormatSurface
         val format = MediaFormat.createVideoFormat(
             MediaFormat.MIMETYPE_VIDEO_AVC,
             width,
             height
         ).apply {
-            setInteger(MediaFormat.KEY_COLOR_FORMAT, MediaCodecInfo.COLOR_FormatSurface)
+            setInteger(MediaFormat.KEY_COLOR_FORMAT, colorFormatSurface)
             setInteger(MediaFormat.KEY_BIT_RATE, bitrate)
             setInteger(MediaFormat.KEY_FRAME_RATE, fps)
             setInteger(MediaFormat.KEY_I_FRAME_INTERVAL, 1)
